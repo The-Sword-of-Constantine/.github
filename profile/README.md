@@ -83,6 +83,8 @@
 + We publish research so defenders can see the real depth of the attack surface.
 + We speak with code, not PowerPoints.
 + We favor reproducible, well-documented, and responsibly disclosed research.
++ We are the ones who need the light, even as we bring it to others.
++ We need dreams, even when they seem out of reach for now.
 ```
 
 ---
@@ -98,4 +100,3 @@
 <sub>⚠️ <strong>Disclaimer:</strong> Kernel drivers, proof-of-concepts, and security research published by this organization are intended only for authorized testing, academic research, and defensive engineering.</sub>
 
 </div>
-
