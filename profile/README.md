@@ -10,10 +10,10 @@
 
 <p align="center">
   <a href="https://github.com/The-Sword-of-Constantine">
-    <img src="https://img.shields.io/badge/ORG-The--Sword--of--Constantine-00ff9f?style=for-the-badge&logo=github&logoColor=black" alt="Organization" />
+    <img src="https://img.shields.io/badge/ORG-The--Sword--of--Constantine-9f00c5?style=for-the-badge&logo=github&logoColor=black" alt="Organization" />
   </a>
   <a href="https://github.com/The-Sword-of-Constantine">
-    <img src="https://img.shields.io/badge/FOCUS-KERNEL%20SECURITY-ff0055?style=for-the-badge&logo=matrix&logoColor=white" alt="Research focus" />
+    <img src="https://img.shields.io/badge/FOCUS-WINDOWS%20KERNEL%20SECURITY-ff0055?style=for-the-badge&logo=matrix&logoColor=white" alt="Research focus" />
   </a>
   <a href="https://github.com/The-Sword-of-Constantine?tab=repositories">
     <img src="https://img.shields.io/badge/STATUS-RESEARCHING-00d9ff?style=for-the-badge&logo=probot&logoColor=black" alt="Research status" />
