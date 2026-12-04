@@ -1,17 +1,8 @@
 <div align="center">
 
-<table>
-  <tr>
-    <td width="190" valign="middle" align="center">
-      <img src="../pics/image-circle.png" alt="The Sword of Constantine" width="170" height="170" />
-    </td>
-    <td valign="middle">
-      <h1><code>[ THE SWORD OF CONSTANTINE ]</code></h1>
-      <h3><code>╔═ WINDOWS KERNEL RESEARCH UNIT ═╗</code></h3>
-      <p><code>OFFENSE // DEFENSE // LOW-LEVEL SYSTEMS</code></p>
-    </td>
-  </tr>
-</table>
+<h1 align="center"><img src="../pics/image-circle.png" alt="The Sword of Constantine" width="140" height="140" align="middle" /> [ THE SWORD OF CONSTANTINE ]</h1>
+<h3 align="center"><code>╔═ WINDOWS KERNEL RESEARCH UNIT ═╗</code></h3>
+<p align="center"><code>OFFENSE // DEFENSE // LOW-LEVEL SYSTEMS</code></p>
 
 <br>
 
@@ -54,15 +45,7 @@
 
 ### `>_ LOADED MODULES / CORE PROJECTS`
 
-```text
-[01] BYOVD ........... attack-surface research
-[02] RMTD/RUST ........ kernel telemetry and protection
-[03] CALLBACKS ........ process and object monitoring
-[04] KSYNC ........... kernel synchronization primitives
-[05] ZPACKER .......... serialization and IPC
-[06] DNS/WFP .......... kernel network filtering
-[07] ZEUS/DLP ........ data protection and access control
-```
+
 
 | Project | Domain | Architecture & Capabilities | Stack |
 | :--- | :---: | :--- | :---: |
