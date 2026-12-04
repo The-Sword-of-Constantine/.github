@@ -1,74 +1,101 @@
 <div align="center">
 
-# **THE SWORD OF CONSTANTINE**
-#### `// KERNEL-LEVEL // OFFENSIVE & DEFENSIVE // RESEARCH UNIT //`
+<table>
+  <tr>
+    <td width="190" valign="middle" align="center">
+      <img src="../pics/image-circle.png" alt="The Sword of Constantine" width="170" height="170" />
+    </td>
+    <td valign="middle">
+      <h1><code>[ THE SWORD OF CONSTANTINE ]</code></h1>
+      <h3><code>╔═ WINDOWS KERNEL RESEARCH UNIT ═╗</code></h3>
+      <p><code>OFFENSE // DEFENSE // LOW-LEVEL SYSTEMS</code></p>
+    </td>
+  </tr>
+</table>
+
+<br>
 
 </div>
 
-
-<p>
+<p align="center">
   <a href="https://github.com/The-Sword-of-Constantine">
-    <img src="https://img.shields.io/badge/ORG-The--Sword--of--Constantine-00ff9f?style=for-the-badge&logo=github&logoColor=black" alt="ORG" />
+    <img src="https://img.shields.io/badge/ORG-The--Sword--of--Constantine-00ff9f?style=for-the-badge&logo=github&logoColor=black" alt="Organization" />
   </a>
   <a href="https://github.com/The-Sword-of-Constantine">
-    <img src="https://img.shields.io/badge/FOCUS-Windows%20Kernel%20%7C%20BYOVD%20%7C%20EDR%20Bypass%20%7C%20DLP-ff0055?style=for-the-badge" alt="Focus" />
+    <img src="https://img.shields.io/badge/FOCUS-KERNEL%20SECURITY-ff0055?style=for-the-badge&logo=matrix&logoColor=white" alt="Research focus" />
+  </a>
+  <a href="https://github.com/The-Sword-of-Constantine?tab=repositories">
+    <img src="https://img.shields.io/badge/STATUS-RESEARCHING-00d9ff?style=for-the-badge&logo=probot&logoColor=black" alt="Research status" />
   </a>
 </p>
 
-</div>
-
 ---
 
-### `>_` WHO_WE_ARE
+### `>_ IDENTITY / WHO WE ARE`
 
-We are a collective of researchers and hackers obsessed with the depths of the **Windows Kernel**.  
-We don't play on the surface. We dive straight into **Ring-0** — manipulating drivers, physical memory, threads, and OS protection mechanisms.
+```text
+┌─[ identity ]
+│  organization  :: The Sword of Constantine
+│  domain        :: Windows kernel security
+│  operations    :: offensive research + defensive engineering
+│  clearance     :: authorized environments only
+└────────────────────────────────────────────────────
+```
 
-> **The Sword of Constantine** — Named after the legendary blade. Capable of both cutting through defenses and forging impenetrable walls.
+**The Sword of Constantine** investigates low-level systems and operating-system security boundaries. Our work spans kernel drivers, memory protection, process and thread isolation, network filtering, and data-loss prevention.
 
 ```yaml
-[ OFFENSIVE ] : Weaponizing legitimately signed drivers (BYOVD) to bypass DSE / PPL / EDR
-[ DEFENSIVE ] : Kernel-mode remote thread interception, process protection & Data Leak Prevention (DLP)
-[ RESEARCH  ] : Building reusable kernel synchronization primitives & toolchains from the ground up
+[ OFFENSIVE ] : Windows kernel, driver, BYOVD, and security-research experiments
+[ DEFENSIVE ] : Kernel-mode detection, process protection, network filtering, and DLP
+[ RESEARCH  ] : Reusable kernel primitives, serialization, and security toolchains
 ```
 
 ---
 
-### `>_` CORE_ARSENAL
+### `>_ LOADED MODULES / CORE PROJECTS`
 
-### `>_` CORE_ARSENAL
+```text
+[01] BYOVD ........... attack-surface research
+[02] RMTD/RUST ........ kernel telemetry and protection
+[03] CALLBACKS ........ process and object monitoring
+[04] KSYNC ........... kernel synchronization primitives
+[05] ZPACKER .......... serialization and IPC
+[06] DNS/WFP .......... kernel network filtering
+[07] ZEUS/DLP ........ data protection and access control
+```
 
 | Project | Domain | Architecture & Capabilities | Stack |
 | :--- | :---: | :--- | :---: |
-| **[UsingBYOVD](https://github.com)** | `Offensive` | Full-featured BYOVD research framework. Privilege escalation, physical memory R/W, PPL control, EDR/AV termination, unsigned driver mapping & LSASS dump. | `C++` |
-| **[rmtrd](https://github.com)** | `Defensive` | Kernel-mode detection and prevention of malicious thread creation. Intercepts `CreateRemoteThread` / `ZwCreateThreadEx` injections in real time. | `Rust` |
-| **[Stitches](https://github.com)** | `Hybrid` | "Frankenstein" research project — integrates APC early-bird injection, process/thread/object/registry callbacks, MiniFilter & process protection. | `C++` |
-| **[ksync](https://github.com)** | `Infra` | Pure Rust wrappers for Windows kernel synchronization primitives (`FastMutex`, `SpinLock`, `Event`, `DPC`, `Timer`, etc.). | `Rust` |
-| **[zpacker](https://github.com)** | `Utility` | Lightweight, dependency-free, header-only C++ serialization toolkit engineered for kernel drivers and IOCTL / IPC communication. | `C++` |
-| **[DNSBlocker](https://github.com)** | `Network` | Kernel-level DNS traffic filtering and blocking driver built upon Windows Filtering Platform (WFP) Callouts. | `C++` |
-| **[Zeus-DLP-System-Demo](https://github.com)** | `Product` | Enterprise Data Loss Prevention (DLP) system demo featuring transparent file encryption, granular access control & screen watermarking. | `Minifilter` |
+| **[UsingBYOVD](https://github.com/The-Sword-of-Constantine/UsingBYOVD)** | `Offensive` | C++ BYOVD security-research framework for studying Windows kernel and privilege-related attack surfaces. | `C++` |
+| **[rmtrd](https://github.com/The-Sword-of-Constantine/rmtrd)** | `Defensive` | Kernel-mode research for detecting and preventing suspicious remote-thread creation. | `Rust` |
+| **[Stitches](https://github.com/The-Sword-of-Constantine/Stitches)** | `Hybrid` | Kernel-security research project combining process, thread, object, and registry callbacks with MiniFilter and protection mechanisms. | `C++` |
+| **[ksync](https://github.com/The-Sword-of-Constantine/ksync)** | `Infrastructure` | Rust wrappers for Windows kernel synchronization primitives such as mutexes, spin locks, events, DPCs, and timers. | `Rust` |
+| **[zpacker](https://github.com/The-Sword-of-Constantine/zpacker)** | `Utility` | Dependency-free, header-only C++ serialization toolkit designed for kernel drivers and IOCTL/IPC communication. | `C++` |
+| **[DNSBlocker](https://github.com/The-Sword-of-Constantine/DNSBlocker)** | `Network` | Kernel-level DNS filtering and blocking research based on Windows Filtering Platform callouts. | `C++` |
+| **[Zeus-DLP-System-Demo](https://github.com/The-Sword-of-Constantine/Zeus-DLP-System-Demo)** | `Product` | Demonstration of a Data Loss Prevention system with file protection, access control, encryption concepts, and screen watermarking. | `C++` / `Minifilter` |
 
 ---
 
-### `>_` PHILOSOPHY
+### `>_ SYSTEM PRINCIPLES`
 
 ```diff
 + We believe true security comes from absolute mastery of the lowest layers.
 + We publish research so defenders can see the real depth of the attack surface.
 + We speak with code, not PowerPoints.
-- We don't sell silver bullets. We forge real weapons and shields.
++ We favor reproducible, well-documented, and responsibly disclosed research.
 ```
 
 ---
 
 <div align="center">
 
-**THE SWORD OF CONSTANTINE**  
-`// THE SWORD NEVER SLEEPS // KERNEL NEVER DIES //`
+**THE SWORD OF CONSTANTINE**
+
+`// OFFENSE FOR UNDERSTANDING // DEFENSE FOR RESILIENCE //`
 
 <br>
 
-<sub>⚠️ **DISCLAIMER:** All kernel drivers, PoCs, and security research published by this unit are strictly intended for authorized red-teaming, academic research, and defensive engineering.</sub>
+<sub>⚠️ <strong>Disclaimer:</strong> Kernel drivers, proof-of-concepts, and security research published by this organization are intended only for authorized testing, academic research, and defensive engineering.</sub>
 
 </div>
 
